@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .div{
+            display: flex;
+            flex-direction: column;
+            padding:30px;
+
+        }
+         button{
+            width: 70px;
+        } 
+        input{
+            width: 200px;
+        }
+    </style>
+    <div>
+        <form class ="div">
+            <label for ="">Name</label>
+            <input type="text" placeholder="enter the name">
+             <label for ="">number</label>
+            <input type="number" placeholder="enter the name">
+             <label for ="">email</label>
+            <input type="email" placeholder="enter the email">
+          <button>sumbit</button>
+        </form>
+    </div>
+    <div id="translated">
+
+    </div>
+    <script  src="https:translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script>
+        function googleTranslateElementInit(){
+            new google.translate.TranslateElement({pagelanguage:'en'}, 'translated');
+        }
+    </script>
+</body>
+
+</html>

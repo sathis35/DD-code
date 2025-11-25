@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <td><h1 id="p1"> rohith</h1></td><br>
+            <td><p id="p2">0</p></td>
+        </tr>
+         <tr>
+            <td><h1 id="v1"> virat</h1></td><br>
+            <td><p id="v2">1</p></td>
+        </tr>
+          <tr>
+            <td><button id="p11"> rohith</button></td>
+             <td><button id="p22"> virat</button></td>
+        </tr>
+    </table>
+    <script>
+        let r1=0;
+        let r2=0;
+        let ba1="Rohit";
+        let ba2="virat";
+        document.getElementById("p11").onclick=function(){
+            r1=r1+1;
+            document.getElementById("p2").innerHTML=r1;
+            updateDom();
+        }
+        document.getElementById("p22").onclick=function(){
+            r2=r2+4;
+            document.getElementById("v2").innerHTML=r2;
+            updateDom();
+        }
+        function updateDom(){
+            if(r2>r1){
+                document.getElementById("p1").innerHTML=ba2;
+               document.getElementById("v1").innerHTML=ba1;
+            document.getElementById("p2").innerHTML=r2;
+            document.getElementById("v2").innerHTML=r1;
+        }
+        else{
+         document.getElementById("p1").innerHTML=ba1;
+        document.getElementById("v1").innerHTML=ba2;
+            document.getElementById("p2").innerHTML=r1;
+            document.getElementById("v2").innerHTML=r2;
+        }
+    }
+    </script>
+</body>
+</html>

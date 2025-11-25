@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <div>
+        <input type="text" placeholder="enter name" id="name">
+        
+        <input type="texttosk"  placeholder="enter" id="tk">
+        <button onclick="update()"><B> submit</B></button>
+    </div>
+    <div>
+        <h1> text</h1>
+    </div>
+    <script>
+        var speech=new SpeechSynthesisUtterance
+
+        function update(){
+            var texttisk=document.getElementById("tk").value
+            texttisk.trim()!="";
+            speech.text=texttisk;
+            speech.rate=1;
+            speech.pitch=1;
+            speech.volume=10;
+            window.speechSynthesis.speak(speech);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>new</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .Main{
+            background: linear-gradient(to right,rgb(190,0,0),rgb(98,0,98));
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+        .sub1{
+            width: 40vw;
+            height: 70vh;
+            position: absolute;
+            top:15vh;
+            left:5vW;
+           border: 3px solid silver;
+           transition: all ease-in-out 2s;
+        }
+        .sub1 img{
+              width: 100vw;
+            height: 100vh;
+            position: absolute;
+        }
+        .sub2{
+            width: 40vw;
+            height: 70vh;
+            position: absolute;
+            top:15vh;
+            right:10vW;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: x-large;
+            border: 3px solid silver;
+            color: white;
+            transition: all ease-in-out 2s;
+        }
+        .sub2 input{
+            width: 300px;
+            height: 50px;
+            border-radius: 10px;
+            background-color: black;
+        }
+        .sub2 button{
+            width: 300px;
+            height: 40px;
+            background-color: black;
+            color:white;
+            border: 3px solid white;
+            border-radius:50px;
+        }
+        ::placeholder{
+            text-size-adjust: ;
+            padding-left: 30px;
+            color: white;
+        }
+        .Main:hover .sub1{
+            left:55vw
+        }
+         .Main:hover .sub2{
+            right:10vw
+        }
+    </style>
+</head>
+<body>
+    <div class="Main">
+        <div class="sub1">
+<img src="https://cms-cdn.kittl.com/ad_maker_5_d2bf792db7.png" alt="">
+        </div>
+
+        <div class="sub2">
+            <h1> Login Here</h1>
+            <form>
+                <input type="text" placeholder="E-mail"><br><br>
+                <input type="email" placeholder="Password"><br><br>
+                <button> submit </button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

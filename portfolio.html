@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .main1{
+            width:100vw;
+            height:10vh;
+            background-color: red;
+            position: relative;
+            
+        }
+          .main2{
+            width: 100vw;
+            height:80vh;
+            background-color: white;
+            position: relative;
+            
+        }
+        .main2 img{
+             width: 100vh;
+             height: 100vh;
+        }
+          .main3{
+            width: 100vw;
+            height:10vh;
+            background-color: red;
+            position: relative;
+    }
+    .main1 h1{
+        margin: 0px;
+    }
+    .main11{
+        top: 50%;
+        left: 50%;
+        color: white;
+        font-size: x-large;
+        position: absolute;
+        transform: translate(-50%,-50%);
+
+    }
+    #im1{
+         width: 100%;
+        height:80%;
+    }
+    .main21{
+        padding: 0%;
+        position: absolute;
+        top:100px;
+        color: black;
+        font-size: x-large;
+        left: 50px;
+    }
+    .main22 button{
+         top: 400px;
+         position: absolute;
+         left: 50px;
+    }
+    .main31 h1{
+        margin: 0px;
+        color: white;        
+    }
+    .main31{
+        top:50%;
+        left:50%;
+        position: absolute; 
+        transform: translate(-50%,-50%);
+    }
+    </style>
+</head>
+<body>
+    <div class="main1">
+        <div class="main11">
+            <img src="" alt="">
+             <h1>sathish</h1>
+            </div>
+        </div>
+
+     <div class="main2">
+        <img src="https://www.shutterstock.com/image-illustration/mesmerizing-3d-illustration-featuring-colorful-600nw-2556435201.jpg" alt="img" id="im1">
+        <div class="main21" id="hidden">
+            <h1 id="h1">Hi there</h1>
+            <h1 id="h2">this is sathish</h1>
+            <h1 id="h3">software developer</h1>
+        </div>
+         <div class="main22">
+            <button id="b">about</button>
+         </div>
+     </div>
+        <!--<div class="main23" id="visible">
+            <h1 id=h11 >this is hidden</h1>
+            <h1> appear event occur</h1>
+        </div>!-->
+     
+      <div class="main3">
+        <div class="main31">
+            <h1> below</h1>
+        </div>
+      </div>
+      <script>
+        function update(){
+
+        }
+        document.getElementById("b").onclick=function(){
+            document.getElementById("h1").innerHTML="I'm very";
+             document.getElementById("h2").innerHTML="passionate about";
+              document.getElementById("h3").innerHTML="My job";
+
+        }
+
+      </script>
+     
+</body>
+</html>

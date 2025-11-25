@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit=" return submitform()">
+        <label for="ha">name</label><br>
+        <input type="text"  id="haa" placeholder="name"><br>
+        <span id="ha1"></span><br>
+        <label for="hb">number</label><br>
+        <input type="text"   id="hbb" placeholder="number"><br>
+        <span id="ha2"></span><br>
+         <label for="hc">email</label><br>
+        <input type="text"  id="hcc" placeholder="email"><br><br>
+        <span id="ha3"></span><br>
+        <input type="submit">
+    </form>
+    <script>
+        function submitform(){
+            let name=document.getElementById("haa").value;
+            let number=document.getElementById("hbb").value;
+            let email=document.getElementById("hcc").value;
+
+            if(name==""){
+                document.getElementById("ha1").innerHTML="enter name first";
+                return false;
+            }
+            else{
+                 document.getElementById("ha1").innerHTML="";
+                
+            }
+            if(number==""){
+                document.getElementById("ha2").innerHTML="enter number first";
+                 return false;
+            }
+             else if(number==isNaN){
+                 document.getElementById("ha2").innerHTML="enter num first type";
+                 return false;
+            }
+            else{
+                 document.getElementById("ha2").innerHTML="";   
+            }
+           
+           
+             if(email==""){
+                document.getElementById("ha3").innerHTML="enter email first";
+                return false;
+            }
+            else{
+                 document.getElementById("ha3").innerHTML="";
+            }
+              alert("alert submitted");
+            return true;
+          
+        }
+    </script>
+</body>
+</html>
